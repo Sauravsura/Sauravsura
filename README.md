@@ -1,5 +1,13 @@
 # 💫 About Me:
-I'm currently working on Implementing YOLOv8 for person detection and custom training this model.<br>I’m looking to collaborate on: Open-source Computer Vision or Deep Learning projects. IoT integrations for smart circuits using ESP32 and arduino<br>I’m looking for help with: Optimizing real-time video processing to reduce latency in multi-camera s <br>Ask me about Python & OpenCV: How to build object detection scripts. <br>RC Models: DIY construction of radio-controlled cars and aircraft.<br>Outside of coding, I enjoy building and generating 3D models of RC aircraft.
+Rescue Grid with Drone Integration (NexHack 2.0, 3rd Prize): disaster response platform with a Next.js dashboard for departments and drone pilots, an Expo citizen app for SOS alerts, and drone integration with autopilot features.<br>
+Object detection with YOLOv8: implementing YOLOv8 for person detection with custom training on my own dataset, and working on reducing latency in multi-camera real-time video processing.<br>
+LabGuardian 2.0: real-time computer vision system built with Python and OpenCV for automated monitoring.<br>
+3D printing and RC builds: designing and printing 3D models of RC aircraft, RC truck components like differential housings and axles, and custom holders and shadow lamps.<br>
+I'm looking to collaborate on: Open-source Computer Vision or Deep Learning projects. IoT integrations for smart circuits using ESP32 and Arduino.<br>
+I'm looking for help with: Optimizing real-time video processing to reduce latency in multi-camera setups.<br>
+Ask me about Python & OpenCV: How to build object detection scripts.<br>
+RC Models: DIY construction of radio-controlled cars and aircraft.<br>
+Outside of coding, I enjoy building and generating 3D models of RC aircraft.
 
 
 ## 🌐 Socials:
